@@ -6,6 +6,8 @@ The goal is straightforward: slice in Cura, then send the finished file to your 
 
 Automatic printing is optional and off by default. If you enable it, the utility asks for confirmation, uploads the file, selects it on the printer, and sends the print-start command. Always check the printer screen before leaving a job unattended.
 
+![Voxel Wi-Fi Utility main window](docs/voxel-wifi-utility.png)
+
 ## Compatibility
 
 **Tested hardware**
@@ -104,6 +106,7 @@ The optional print sequence waits three seconds after finalization, sends `M23` 
 | `VoxelWiFiUtility.spec` | PyInstaller build definition (UPX disabled) |
 | `requirements.txt` | Python dependencies |
 | `tests/test_legacy_packet.py` | Packet framing unit tests |
+| `docs/voxel-wifi-utility.png` | Application screenshot |
 | `LICENSE` | MIT license |
 
 ## Important notes
