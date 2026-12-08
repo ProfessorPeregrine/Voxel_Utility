@@ -16,7 +16,7 @@ Automatic printing is optional and off by default. If you enable it, the utility
 
 **Software**
 - Windows 10 or 11
-- Ultimaker Cura, use the Adventurer 3 printer settings
+- Ultimaker Cura 5.14.0 or higher, use the Adventurer 3 printer settings
 - Python 3.9 or later (when running from source or building)
 - [gx-converter](https://pypi.org/project/gx-converter/) ([source](https://github.com/bkienzle/gx-converter))
 
